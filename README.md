@@ -14,7 +14,7 @@ from google import genai
 from google.genai import types
 
 VOICE = "en-GB-RyanNeural"  # calm, formal male voice, close to Jarvis's tone
-# For Hindi instead, use: "hi-IN-MadhurNeural"
+
 
 CACHE_DIR = "voice_cache"
 os.makedirs(CACHE_DIR, exist_ok=True)
