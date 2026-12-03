@@ -202,7 +202,8 @@ if __name__ == "__main__":
         elif "who made you" in query or "who make you" in query or "who created you" in query:
             speak("I was created by you, sir. Every line of my code, every word I speak, was built by your own hands.")
             speak("You are my creator, Mr. Kaif Ahmad Khan, and I exist for one purpose alone: to serve and assist you.")
-            speak("It is, and will always be, my greatest honor.")  speak("You made me, sir. I am your personal assistant, Mr. Kaif Ahmad Khan.")
+            speak("It is, and will always be, my greatest honor.")  
+            speak("You made me, sir. I am your personal assistant, Mr. Kaif Ahmad Khan.")
         elif "tell me a joke" in query:
             speak(pyjokes.get_joke())
         elif "shutdown" in query:
